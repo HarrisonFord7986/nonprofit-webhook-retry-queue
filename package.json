@@ -1,0 +1,21 @@
+{
+  "name": "nonprofit-webhook-retry-queue",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "tsx src/nonprofit_delivery_service.ts",
+    "queue:create": "tsx src/nonprofit_delivery_service.ts --create-queue",
+    "worker": "tsx src/nonprofit_delivery_service.ts --consume-once",
+    "test": "tsx --test test/delivery_decision.test.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.10",
+    "tsx": "^4.19.3",
+    "typescript": "^5.8.2"
+  }
+}
